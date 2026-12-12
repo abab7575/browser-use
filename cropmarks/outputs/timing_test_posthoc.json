@@ -1,0 +1,91 @@
+{
+ "difference_image_dates": {
+  "peak_date": "2018-07-10",
+  "wet_reference_dates": [
+   "2016-06-02",
+   "2016-06-05",
+   "2016-08-04",
+   "2017-06-17",
+   "2017-06-20",
+   "2017-07-17"
+  ]
+ },
+ "NDRE65_primary_dates": {
+  "n_in_window": 4,
+  "n_outside": 5,
+  "mean_AUC_in_window": 0.503,
+  "mean_AUC_outside": 0.432,
+  "difference": 0.071,
+  "permutation_p_one_sided": 0.1349206349206349,
+  "spearman_AUC_vs_SMD": 0.55,
+  "spearman_p": 0.12497678418833194
+ },
+ "NDRE65_all_dates_ge40pct_clear": {
+  "n_in_window": 6,
+  "n_outside": 8,
+  "mean_AUC_in_window": 0.507,
+  "mean_AUC_outside": 0.468,
+  "difference": 0.039,
+  "permutation_p_one_sided": 0.20945720945720947,
+  "spearman_AUC_vs_SMD": 0.343,
+  "spearman_p": 0.2295724979159092
+ },
+ "NDRE65_2018window_vs_wetyears": {
+  "mean_AUC_2018_window": 0.503,
+  "mean_AUC_2016_2017": 0.464,
+  "n_wet_dates": 10,
+  "mannwhitney_p_one_sided": 0.1198801198801199
+ },
+ "NDVI_primary_dates": {
+  "n_in_window": 4,
+  "n_outside": 5,
+  "mean_AUC_in_window": 0.466,
+  "mean_AUC_outside": 0.387,
+  "difference": 0.08,
+  "permutation_p_one_sided": 0.15079365079365079,
+  "spearman_AUC_vs_SMD": 0.483,
+  "spearman_p": 0.18746985521554216
+ },
+ "NDVI_all_dates_ge40pct_clear": {
+  "n_in_window": 6,
+  "n_outside": 8,
+  "mean_AUC_in_window": 0.476,
+  "mean_AUC_outside": 0.437,
+  "difference": 0.039,
+  "permutation_p_one_sided": 0.2680652680652681,
+  "spearman_AUC_vs_SMD": 0.312,
+  "spearman_p": 0.2767987910588649
+ },
+ "NDVI_2018window_vs_wetyears": {
+  "mean_AUC_2018_window": 0.466,
+  "mean_AUC_2016_2017": 0.433,
+  "n_wet_dates": 10,
+  "mannwhitney_p_one_sided": 0.15184815184815187
+ },
+ "NDRE_primary_dates": {
+  "n_in_window": 4,
+  "n_outside": 5,
+  "mean_AUC_in_window": 0.494,
+  "mean_AUC_outside": 0.434,
+  "difference": 0.06,
+  "permutation_p_one_sided": 0.19047619047619047,
+  "spearman_AUC_vs_SMD": 0.55,
+  "spearman_p": 0.12497678418833194
+ },
+ "NDRE_all_dates_ge40pct_clear": {
+  "n_in_window": 6,
+  "n_outside": 8,
+  "mean_AUC_in_window": 0.508,
+  "mean_AUC_outside": 0.473,
+  "difference": 0.035,
+  "permutation_p_one_sided": 0.2500832500832501,
+  "spearman_AUC_vs_SMD": 0.385,
+  "spearman_p": 0.17450875077509553
+ },
+ "NDRE_2018window_vs_wetyears": {
+  "mean_AUC_2018_window": 0.494,
+  "mean_AUC_2016_2017": 0.468,
+  "n_wet_dates": 10,
+  "mannwhitney_p_one_sided": 0.2267732267732268
+ }
+}

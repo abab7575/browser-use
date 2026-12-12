@@ -1,0 +1,7 @@
+station,year,rain_AprSep_mm,pe_AprSep_mm,max_smd_model,max_smd_naive,date_max_smd_model,days_smd_model_ge_75,max_smd_met_wd,max_smd_met_md,corr_model_vs_met_wd
+Dunsany,2016,445,383,68.0,69.7,2016-08-16,0,38.0,38.0,0.819
+Dunsany,2017,415,399,65.1,65.9,2017-05-11,0,49.7,49.7,0.65
+Dunsany,2018,243,451,106.0,110.0,2018-07-14,72,90.3,90.3,0.966
+Dublin Airport,2016,356,434,90.4,110.0,2016-08-16,45,58.4,58.4,0.873
+Dublin Airport,2017,338,425,83.2,110.0,2017-07-18,20,58.4,58.4,0.687
+Dublin Airport,2018,225,452,107.4,110.0,2018-07-14,86,94.3,94.3,0.975

@@ -1,0 +1,8 @@
+.venv/
+data/s2cache/
+data/zmaps*.npz
+# re-include files the parent repo ignores
+!*.csv
+!*.json
+!report.md
+!uv.lock
